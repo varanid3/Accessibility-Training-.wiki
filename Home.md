@@ -2,6 +2,7 @@
 
 **iOS Accessibility Testing Guide Using VoiceOver**
 WCAG 2.x Levels A and AA
+
 **WCAG is organized into four principles:**
 **1.	Perceivable**
 **2.	Operable**
