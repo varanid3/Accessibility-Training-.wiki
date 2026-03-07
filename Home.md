@@ -15,6 +15,7 @@ ________________________________________
 **1.1 Text Alternatives**
 1.1.1 Non-Text Content (Level A)
 Images, icons, and controls must have text alternatives.
+
 How to Test
 1.	Turn on VoiceOver.
 2.	Swipe right through all elements.
