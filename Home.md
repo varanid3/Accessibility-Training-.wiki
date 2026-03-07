@@ -18,9 +18,9 @@ ________________________________________
 1. **PERCEIVABLE**
 Users must be able to perceive the content.
 ________________________________________
-**1.1 Text Alternatives**
-1.1.1 Non-Text Content (Level A)
-Images, icons, and controls must have text alternatives.
+****1.1 Text Alternatives****
+**1.1.1 Non-Text Content (Level A)**
+**Images, icons, and controls must have text alternatives.**
 
 How to Test
 1.	Turn on VoiceOver.
@@ -36,10 +36,10 @@ VoiceOver reads:
 •	“Image”
 •	“Unlabeled button”
 ________________________________________
-1.2 Time-Based Media
+**1.2 Time-Based Media**
 (Mostly applies to video/audio content in apps.)
 ________________________________________
-1.2.1 Audio-only and Video-only (Level A)
+**1.2.1 Audio-only and Video-only (Level A)**
 Audio content must have a text alternative.
 How to Test
 1.	Play audio-only media.
@@ -47,7 +47,7 @@ How to Test
 Pass
 Transcript or description available.
 ________________________________________
-1.2.2 Captions for Pre-Recorded Video (Level A)
+**1.2.2 Captions for Pre-Recorded Video (Level A)**
 Videos must include captions.
 How to Test
 1.	Play a video in the app.
@@ -55,7 +55,7 @@ How to Test
 Pass
 Captions accurately match speech.
 ________________________________________
-1.2.3 Audio Description or Media Alternative (Level A)
+**1.2.3 Audio Description or Media Alternative (Level A)**
 Visual information must be described.
 How to Test
 Watch video and confirm:
@@ -63,19 +63,19 @@ Watch video and confirm:
 OR
 •	text description provided.
 ________________________________________
-1.2.4 Captions for Live Video (Level AA)
+**1.2.4 Captions for Live Video (Level AA)**
 Live streams must include captions.
 How to Test
 Open a live video stream.
 Pass
 Real-time captions appear.
 ________________________________________
-1.2.5 Audio Description (Level AA)
+**1.2.5 Audio Description (Level AA)**
 Pre-recorded videos include audio descriptions.
 ________________________________________
 1.3 Adaptable Content
 ________________________________________
-1.3.1 Info and Relationships (Level A)
+**1.3.1 Info and Relationships (Level A)**
 Structure must be programmatically defined.
 Examples:
 •	headings
@@ -92,7 +92,7 @@ VoiceOver announces:
 Fail
 Everything reads as plain text.
 ________________________________________
-1.3.2 Meaningful Sequence (Level A)
+**1.3.2 Meaningful Sequence (Level A)**
 Content order must make sense.
 How to Test
 Swipe right through the page.
@@ -101,16 +101,16 @@ Logical reading order.
 Example:
 Title → Description → Input → Button
 ________________________________________
-1.3.3 Sensory Characteristics (Level A)
+**1.3.3 Sensory Characteristics (Level A)**
 Instructions must not rely only on visual cues.
 Fail Example
 “Press the green button.”
 Pass Example
 “Press the submit button.”
 ________________________________________
-1.4 Distinguishable
+**1.4 Distinguishable**
 ________________________________________
-1.4.1 Use of Color (Level A)
+**1.4.1 Use of Color (Level A)**
 Color cannot be the only way to convey meaning.
 How to Test
 Look for messages like:
@@ -121,7 +121,7 @@ Errors shown only in red.
 Pass
 Error icon + text.
 ________________________________________
-1.4.2 Audio Control (Level A)
+**1.4.2 Audio Control (Level A)**
 Audio longer than 3 seconds must have controls.
 Test
 Play audio in the app.
