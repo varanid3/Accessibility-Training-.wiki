@@ -1,1 +1,30 @@
-r
+| **#** | **Guideline / Criterion** | **Level** | **Testing Steps** | **Expected Result** |
+| --- | --- | --- | --- | --- |
+| 1   | Non-text Content | A   | 1\. Inspect all &lt;img&gt; elements. 2. Verify alt attribute: decorative → alt="", informative → descriptive. 3. Test with screen reader to confirm alt text conveys meaning. 4. Functional images (buttons/links) → alt describes function. | All non-text content conveys equivalent information via text or screen reader. |
+| 2   | Audio-only and Video-only | A   | 1\. Identify audio-only files → verify transcript exists. 2. Identify video-only files → verify text alternative exists. 3. Test transcript with screen reader. | Users can access all content without audio or visual cues. |
+| 3   | Captions (Prerecorded) | AA  | 1\. Play video and enable captions. 2. Verify captions match spoken content. 3. Check timing accuracy. | Captions accurately convey all spoken information. |
+| 4   | Audio Description (Prerecorded) | AA  | 1\. Play video. 2. Verify audio description narrates essential visual content. 3. Compare audio description with visual content. | Users with visual impairments receive essential visual info via audio. |
+| 5   | Captions (Live) | AA  | 1\. Access live video. 2. Enable captions. 3. Observe accuracy and timing. | Live captions accurately convey spoken content in real time. |
+| 6   | Info & Relationships | A   | 1\. Inspect headings (&lt;h1&gt;-&lt;h6&gt;), lists (&lt;ul&gt;/&lt;ol&gt;), tables (&lt;table&gt;/&lt;th&gt;). 2. Use screen reader to verify semantic reading order. | Content structure conveys correct hierarchy and relationships. |
+| 7   | Meaningful Sequence | AA  | 1\. Navigate using keyboard/screen reader. 2. Verify content reads logically in intended order. | Users perceive content in a meaningful sequence matching visual layout. |
+| 8   | Sensory Characteristics | AA  | 1\. Review instructions for reliance on color, shape, or sound. 2. Verify alternative cues exist (e.g., text labels). 3. Test with screen reader or color-blind simulator. | Instructions are perceivable without relying solely on sensory characteristics. |
+| 9   | Use of Color | A   | 1\. Identify content relying on color. 2. Verify alternative visual cues (text, symbols). 3. Test with color-blind simulator. | Information is perceivable without color. |
+| 10  | Audio Control | A   | 1\. Identify audio autoplay. 2. Verify controls exist to play/pause/stop audio. 3. Test controls via keyboard and screen reader. | Users can stop or control audio. |
+| 11  | Contrast (Minimum) | AA  | 1\. Use contrast checker (WebAIM, axe) → normal text ≥4.5:1, large text ≥3:1. 2. Test hover/focus states of links/buttons. | Text is readable by users with low vision. |
+| 12  | Resize Text | AA  | 1\. Zoom browser to 200%. 2. Verify content layout, forms, and menus remain usable. | Content remains readable and functional when resized. |
+| 13  | Images of Text | AA  | 1\. Identify text embedded in images. 2. Verify use is necessary. 3. Provide actual text alternatives where possible. | Text is accessible as text rather than images unless essential. |
+| 14  | Keyboard Accessible | A   | 1\. Navigate page using Tab, Shift+Tab, Arrow keys, Enter, Space. 2. Verify all interactive elements are focusable. 3. Complete workflows (forms, navigation) via keyboard. | All functionality accessible via keyboard. |
+| 15  | Timing Adjustable | A   | 1\. Identify time-sensitive actions. 2. Verify options to extend or pause time. 3. Test completion of action without default timing limit. | Users can complete tasks without timing constraints. |
+| 16  | Three Flashes or Below Threshold | A   | 1\. Identify animations/GIFs. 2. Measure flash frequency (frame-by-frame if needed). 3. Verify no content flashes >3/sec. | Content does not induce seizures or physical reactions. |
+| 17  | Bypass Blocks | A   | 1\. Verify "Skip to main content" link exists. 2. Test via keyboard or screen reader → focus moves to main content. | Users can skip repeated content. |
+| 18  | Link Purpose (In Context) | AA  | 1\. Read link text out of context. 2. Verify descriptive purpose is clear (avoid "click here"). | Users understand link function without surrounding content. |
+| 19  | Focus Visible | AA  | 1\. Tab through all interactive elements. 2. Verify visual focus indicator appears (outline, highlight). | Users can identify currently focused element. |
+| 20  | Language of Page | A   | 1\. Inspect &lt;html lang&gt; attribute. 2. Test with screen reader → pronunciation matches language. | Screen reader announces correct language. |
+| 21  | Language of Parts | AA  | 1\. Inspect multilingual sections for proper lang attribute. 2. Verify screen reader announces text in correct language. | Users can perceive language changes accurately. |
+| 22  | On Focus | A   | 1\. Tab through interactive elements. 2. Verify focus does not trigger unexpected changes (redirects, modals). | No unexpected content changes occur on focus. |
+| 23  | Consistent Navigation | AA  | 1\. Navigate multiple pages. 2. Verify menus, links, and navigation remain consistent. | Users can navigate consistently across pages. |
+| 24  | Consistent Identification | AA  | 1\. Verify UI elements with same functionality are labeled consistently. | Users can identify and predict functionality. |
+| 25  | Error Identification | A   | 1\. Submit form with invalid/missing fields. 2. Verify errors displayed near affected fields. 3. Test screen reader announcement. | Users can identify and understand input errors. |
+| 26  | Error Suggestion | AA  | 1\. Submit form with incorrect input. 2. Verify suggestions for correction provided. | Users receive guidance for correcting errors. |
+| 27  | Error Prevention | AA  | 1\. Test legal/financial forms. 2. Verify confirmation or review mechanisms prevent errors. | Errors are prevented before submission. |
+| 28  | Parsing | A   | 1\. Validate HTML/CSS via W3C Validator. 2. Check ARIA attributes for proper roles and states. 3. Test across multiple browsers and assistive technologies. | Page content interpreted correctly by assistive technologies. |
