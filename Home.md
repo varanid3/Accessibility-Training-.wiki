@@ -6,8 +6,11 @@ WCAG 2.x Levels A and AA
 **WCAG is organized into four principles:**
 
 **1.	Perceivable**
+
 **2.	Operable**
+
 **3.	Understandable**
+
 **4.	Robust**
 
 Each principle includes success criteria. Below are all Level A and AA criteria with practical VoiceOver testing steps.
