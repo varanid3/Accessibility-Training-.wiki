@@ -41,6 +41,7 @@ ________________________________________
 ________________________________________
 **1.2.1 Audio-only and Video-only (Level A)**
 Audio content must have a text alternative.
+
 How to Test
 1.	Play audio-only media.
 2.	Look for transcript or description.
@@ -58,6 +59,7 @@ Captions accurately match speech.
 ________________________________________
 **1.2.3 Audio Description or Media Alternative (Level A)**
 Visual information must be described.
+
 How to Test
 Watch video and confirm:
 •	narration explains key visuals
@@ -66,6 +68,7 @@ OR
 ________________________________________
 **1.2.4 Captions for Live Video (Level AA)**
 Live streams must include captions.
+
 How to Test
 Open a live video stream.
 Pass
@@ -82,6 +85,7 @@ Examples:
 •	headings
 •	lists
 •	form labels
+
 How to Test
 Navigate with VoiceOver.
 Pass
@@ -95,6 +99,7 @@ Everything reads as plain text.
 ________________________________________
 **1.3.2 Meaningful Sequence (Level A)**
 Content order must make sense.
+
 How to Test
 Swipe right through the page.
 Pass
@@ -113,6 +118,7 @@ ________________________________________
 ________________________________________
 **1.4.1 Use of Color (Level A)**
 Color cannot be the only way to convey meaning.
+
 How to Test
 Look for messages like:
 •	errors
@@ -124,7 +130,8 @@ Error icon + text.
 ________________________________________
 **1.4.2 Audio Control (Level A)**
 Audio longer than 3 seconds must have controls.
-Test
+
+How to Test
 Play audio in the app.
 Confirm pause/stop controls.
 ________________________________________
@@ -133,11 +140,13 @@ Text contrast must meet minimum ratios.
 Required
 •	Normal text: 4.5:1
 •	Large text: 3:1
+
 How to Test
 Use a contrast checking tool or design specs.
 ________________________________________
 1.4.4 Resize Text (Level AA)
 Text must scale to 200%.
+
 How to Test
 1.	Go to Settings → Accessibility → Display & Text Size
 2.	Enable Larger Text
@@ -148,7 +157,8 @@ Pass
 ________________________________________
 1.4.5 Images of Text (Level AA)
 Text should not be embedded in images.
-Test
+
+How to Test
 Zoom in on text inside images.
 Fail
 Image-only text not readable by VoiceOver.
@@ -161,6 +171,7 @@ On mobile this maps to screen reader navigation.
 ________________________________________
 2.1.1 Keyboard Accessible (Level A)
 All functionality must be accessible.
+
 How to Test
 Use only VoiceOver gestures:
 •	swipe
@@ -174,7 +185,8 @@ Elements cannot be focused.
 ________________________________________
 2.1.2 No Keyboard Trap (Level A)
 Users must be able to leave any component.
-Test
+
+How to Test
 Enter modal dialogs or widgets.
 Confirm you can swipe away or exit.
 ________________________________________
@@ -182,13 +194,15 @@ ________________________________________
 ________________________________________
 2.2.1 Timing Adjustable (Level A)
 Users must be able to extend time limits.
-Test
+
+How to Test
 Login sessions or timed forms.
 Confirm warning or extension option.
 ________________________________________
 2.2.2 Pause, Stop, Hide (Level A)
 Moving or auto-updating content must be controllable.
-Test
+
+How to Test
 Look for:
 •	carousels
 •	auto-scrolling banners
@@ -198,7 +212,8 @@ ________________________________________
 ________________________________________
 2.3.1 Three Flashes or Below Threshold (Level A)
 Content must not flash excessively.
-Test
+
+How to Test
 Check animations or videos.
 Ensure no rapid flashing.
 ________________________________________
@@ -211,7 +226,8 @@ Check for navigation shortcuts or headings.
 ________________________________________
 2.4.2 Page Titled (Level A)
 Screens must have clear titles.
-Test
+How to Test
+
 When screen loads:
 VoiceOver should read the screen title.
 Example:
