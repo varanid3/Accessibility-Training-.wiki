@@ -1,18 +1,18 @@
 ******iOS Accessibility Testing Guide Using VoiceOver (WCAG A & AA)******
 
-iOS Accessibility Testing Guide Using VoiceOver
+**iOS Accessibility Testing Guide Using VoiceOver**
 WCAG 2.x Levels A and AA
-WCAG is organized into four principles:
-1.	Perceivable
-2.	Operable
-3.	Understandable
-4.	Robust
+**WCAG is organized into four principles:**
+**1.	Perceivable**
+**2.	Operable**
+**3.	Understandable**
+**4.	Robust**
 Each principle includes success criteria. Below are all Level A and AA criteria with practical VoiceOver testing steps.
 ________________________________________
-1. PERCEIVABLE
+1. **PERCEIVABLE**
 Users must be able to perceive the content.
 ________________________________________
-1.1 Text Alternatives
+**1.1 Text Alternatives**
 1.1.1 Non-Text Content (Level A)
 Images, icons, and controls must have text alternatives.
 How to Test
