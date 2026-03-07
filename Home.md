@@ -49,6 +49,7 @@ Transcript or description available.
 ________________________________________
 **1.2.2 Captions for Pre-Recorded Video (Level A)**
 Videos must include captions.
+
 How to Test
 1.	Play a video in the app.
 2.	Enable captions if available.
