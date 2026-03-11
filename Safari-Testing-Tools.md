@@ -1,0 +1,9 @@
+| **Tool** | **Type** | **Automation Level** | **Safari Compatibility** | **Key Features** | **Download / Access** |
+| --- | --- | --- | --- | --- | --- |
+| **a11yTools** | Safari Extension | Automated + visual inspection | Native Safari extension | Checks headings, forms, ARIA, alt text, tabindex, contrast, and integrates tools like axe, WAVE, tota11y, and HTML_CodeSniffer | [Download from Mac App Store](https://pauljadam.com/extension.html?utm_source=chatgpt.com) |
+| **HTML_CodeSniffer** | Bookmarklet / JS library | Automated WCAG rule testing | Works in Safari via bookmarklet | Identifies WCAG violations, highlights issues in the page DOM | <https://squizlabs.github.io/HTML_CodeSniffer/> |
+| **tota11y** | Bookmarklet / JS library | Semi-automated visual checks | Works in Safari | Visual overlays for headings, contrast issues, ARIA attributes, and link text problems | <https://khan.github.io/tota11y/> |
+| **axe-core** | JavaScript accessibility engine | Fully automated (CI/CD capable) | Works in Safari via console or test frameworks | Automated WCAG checks, integration with Selenium/Playwright/Jest pipelines | <https://github.com/dequelabs/axe-core> |
+| **PaulJAdam Accessibility Bookmarklets** | Bookmarklet toolkit | Automated + manual helpers | Works in Safari | Collection of accessibility bookmarklets for inspecting ARIA, landmarks, headings, etc. | <https://pauljadam.com/bookmarklets.html> |
+| **NC State Accessibility Bookmarklets** | Bookmarklet toolkit | Automated checks | Works in Safari | Quick testing for headings, images, form labels, and structure | [https://accessibility-bookmarklets.org](https://accessibility-bookmarklets.org/) |
+| **BrowserStack Accessibility Testing** | Cloud testing platform | Automated scans + assisted testing | Tests Safari on real devices | Automated WCAG scans, screen reader testing, workflow analysis | <https://www.browserstack.com/accessibility-testing> |
